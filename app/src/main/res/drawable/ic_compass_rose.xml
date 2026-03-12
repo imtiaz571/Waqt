@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Compass rose for Qibla screen -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Outer circle -->
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="3"
+        android:pathData="M150,10 A140,140 0 1,1 149.99,10" />
+
+    <!-- Inner circle -->
+    <path
+        android:strokeColor="#388E3C"
+        android:strokeWidth="1.5"
+        android:pathData="M150,40 A110,110 0 1,1 149.99,40" />
+
+    <!-- N marker -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M150,15 L145,35 L155,35 Z" />
+
+    <!-- S marker -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M150,285 L145,265 L155,265 Z" />
+
+    <!-- E marker -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M285,150 L265,145 L265,155 Z" />
+
+    <!-- W marker -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M15,150 L35,145 L35,155 Z" />
+
+    <!-- Degree tick marks (simplified) -->
+    <path
+        android:strokeColor="#66BB6A"
+        android:strokeWidth="1"
+        android:pathData="M150,12 L150,22 M150,278 L150,288 M12,150 L22,150 M278,150 L288,150" />
+
+</vector>

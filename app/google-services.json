@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750514682429",
+    "project_id": "waqt-34335",
+    "storage_bucket": "waqt-34335.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750514682429:android:d8b112fb6f46057fe64854",
+        "android_client_info": {
+          "package_name": "com.namazwaqt.live"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4jpQEK09534KMEyFa4sBkCcSW_Zx9vr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

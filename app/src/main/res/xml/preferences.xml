@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Preferences XML for Settings screen -->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Calculation Method -->
+    <PreferenceCategory android:title="Prayer Calculation">
+
+        <ListPreference
+            android:key="calculation_method"
+            android:title="Calculation Method"
+            android:summary="Method used to calculate prayer times"
+            android:entries="@array/calculation_methods"
+            android:entryValues="@array/calculation_method_values"
+            android:defaultValue="KARACHI" />
+
+        <ListPreference
+            android:key="madhab"
+            android:title="Madhab (Asr)"
+            android:summary="Juristic school for Asr calculation"
+            android:entries="@array/madhab_names"
+            android:entryValues="@array/madhab_values"
+            android:defaultValue="HANAFI" />
+
+    </PreferenceCategory>
+
+    <!-- Notifications -->
+    <PreferenceCategory android:title="Notifications">
+
+        <SwitchPreferenceCompat
+            android:key="notify_fajr"
+            android:title="Fajr Notification"
+            android:summary="Alert 15 minutes before Fajr"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="notify_dhuhr"
+            android:title="Dhuhr Notification"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="notify_asr"
+            android:title="Asr Notification"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="notify_maghrib"
+            android:title="Maghrib Notification"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="notify_isha"
+            android:title="Isha Notification"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="notify_nearby_mosque"
+            android:title="Nearby Mosque Alert"
+            android:summary="Notification when near a mosque"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <!-- Display -->
+    <PreferenceCategory android:title="Display">
+
+        <ListPreference
+            android:key="default_radius"
+            android:title="Default Search Radius"
+            android:summary="Range for finding nearby mosques"
+            android:entries="@array/radius_labels"
+            android:entryValues="@array/radius_values"
+            android:defaultValue="5" />
+
+        <SwitchPreferenceCompat
+            android:key="use_24_hour"
+            android:title="24-Hour Format"
+            android:summary="Display times in 24-hour format"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
+
+    <!-- Account -->
+    <PreferenceCategory android:title="Account">
+
+        <Preference
+            android:key="sign_out"
+            android:title="Sign Out"
+            android:summary="Sign out of your account" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

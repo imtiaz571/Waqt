@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors — Islamic Green and Gold -->
+    <color name="primary">#1B5E20</color>
+    <color name="primary_dark">#0D3B0F</color>
+    <color name="primary_light">#2E7D32</color>
+    <color name="primary_variant">#388E3C</color>
+
+    <!-- Secondary Colors — Gold -->
+    <color name="secondary">#FFD700</color>
+    <color name="secondary_dark">#C7A600</color>
+    <color name="secondary_light">#FFE44D</color>
+
+    <!-- Accent / Live Indicator -->
+    <color name="accent">#4CAF50</color>
+    <color name="live_indicator">#4CAF50</color>
+    <color name="live_pulse">#804CAF50</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_secondary">#000000</color>
+
+    <!-- Digital Board Colors -->
+    <color name="board_background">#000000</color>
+    <color name="board_gold">#FFD700</color>
+    <color name="board_green">#4CAF50</color>
+    <color name="board_text">#FFFFFF</color>
+    <color name="board_muted">#555555</color>
+    <color name="board_highlight">#FF5722</color>
+    <color name="board_prayer_active">#FFD700</color>
+    <color name="board_prayer_passed">#444444</color>
+    <color name="board_ticker_bg">#1A1A1A</color>
+
+    <!-- Digital Board Color Aliases (used in layouts) -->
+    <color name="digital_board_bg">#000000</color>
+    <color name="digital_board_gold">#FFD700</color>
+    <color name="digital_board_green">#4CAF50</color>
+    <color name="digital_board_text">#FFFFFF</color>
+    <color name="live_red">#F44336</color>
+
+    <!-- Prayer-specific Colors -->
+    <color name="prayer_fajr">#1565C0</color>
+    <color name="prayer_sunrise">#FF8F00</color>
+    <color name="prayer_dhuhr">#F9A825</color>
+    <color name="prayer_asr">#EF6C00</color>
+    <color name="prayer_maghrib">#D84315</color>
+    <color name="prayer_isha">#283593</color>
+
+    <!-- Status Colors -->
+    <color name="verified_badge">#2196F3</color>
+    <color name="error">#D32F2F</color>
+    <color name="warning">#FF9800</color>
+    <color name="success">#4CAF50</color>
+
+    <!-- Map Marker Colors -->
+    <color name="marker_bubble_bg">#1B5E20</color>
+    <color name="marker_bubble_text">#FFFFFF</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#80000000</color>
+</resources>
