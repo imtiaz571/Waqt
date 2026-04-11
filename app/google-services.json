@@ -1,26 +1,44 @@
 {
   "project_info": {
-    "project_number": "750514682429",
-    "project_id": "waqt-34335",
-    "storage_bucket": "waqt-34335.firebasestorage.app"
+    "project_number": "821308129307",
+    "project_id": "waqt-e8157",
+    "storage_bucket": "waqt-e8157.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:750514682429:android:d8b112fb6f46057fe64854",
+        "mobilesdk_app_id": "1:821308129307:android:04f2235bfd8c0c077378be",
         "android_client_info": {
           "package_name": "com.namazwaqt.live"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "821308129307-5580eesltgr503pf455kie091dlaf6pv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.namazwaqt.live",
+            "certificate_hash": "7269856b4a265cf1c983a061a05c8b649c1d641d"
+          }
+        },
+        {
+          "client_id": "821308129307-8u8cbvfnls3m27olm7da37c71l6k37fq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyB4jpQEK09534KMEyFa4sBkCcSW_Zx9vr8"
+          "current_key": "AIzaSyBx3QtwH7IFAvwTKugs85vUll4PdadcijY"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "821308129307-8u8cbvfnls3m27olm7da37c71l6k37fq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

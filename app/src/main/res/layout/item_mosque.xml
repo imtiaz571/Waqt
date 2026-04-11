@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/spacing_md"
+    android:layout_marginVertical="@dimen/spacing_xs"
+    app:cardBackgroundColor="@color/dark_card"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/gold_dark"
+    app:strokeWidth="0.5dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/spacing_md">
+
+            <!-- Mosque Name & Live Status -->
+            <TextView
+                android:id="@+id/mosque_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_subtitle"
+                android:textStyle="bold"
+                android:letterSpacing="0.01"
+                android:maxLines="1"
+                android:ellipsize="end"
+                app:layout_constraintEnd_toStartOf="@+id/live_badge"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/live_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_live_badge"
+                android:paddingHorizontal="@dimen/spacing_sm"
+                android:paddingVertical="2dp"
+                android:text="@string/live_badge"
+                android:textColor="@color/live_red"
+                android:textSize="@dimen/text_overline"
+                android:textStyle="bold"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@+id/mosque_name"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/mosque_name" />
+
+            <!-- Address with context icon -->
+            <TextView
+                android:id="@+id/mosque_address"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body_small"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:alpha="0.8"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/mosque_name" />
+
+            <!-- Distance & Duration Info Row (Flattened) -->
+            <ImageView
+                android:id="@+id/ic_dist"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:src="@drawable/ic_directions"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/mosque_address"
+                app:tint="@color/gold" />
+
+            <TextView
+                android:id="@+id/mosque_distance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:textColor="@color/gold"
+                android:textSize="@dimen/text_body_small"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/ic_dist"
+                app:layout_constraintStart_toEndOf="@+id/ic_dist"
+                app:layout_constraintTop_toTopOf="@+id/ic_dist" />
+
+            <!-- Separator -->
+            <View
+                android:id="@+id/divider"
+                android:layout_width="0dp"
+                android:layout_height="0.5dp"
+                android:background="@color/divider"
+                android:layout_marginTop="@dimen/spacing_sm"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/ic_dist" />
+
+            <!-- Action Buttons (Flattened) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_directions"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="@string/get_directions"
+                android:textColor="@color/google_teal"
+                android:textSize="@dimen/text_caption"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/divider"
+                app:strokeColor="@color/google_teal"
+                app:iconTint="@color/google_teal" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_jamaat_times"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:text="Jamaat Times"
+                android:textColor="@color/gold"
+                android:textSize="@dimen/text_caption"
+                app:layout_constraintBottom_toBottomOf="@+id/btn_directions"
+                app:layout_constraintEnd_toStartOf="@+id/btn_directions"
+                app:layout_constraintTop_toTopOf="@+id/btn_directions"
+                app:strokeColor="@color/gold_dark"
+                app:iconTint="@color/gold" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>

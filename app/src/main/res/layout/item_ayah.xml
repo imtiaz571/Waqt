@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/spacing_md"
+    android:paddingVertical="@dimen/spacing_sm">
+
+    <!-- Ayah Text (Arabic, RTL) -->
+    <TextView
+        android:id="@+id/ayah_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:lineSpacingMultiplier="1.8"
+        android:textAlignment="viewEnd"
+        android:textColor="@color/text_primary"
+        android:textDirection="rtl"
+        android:textSize="24sp" />
+
+    <!-- Ayah Number Badge -->
+    <TextView
+        android:id="@+id/ayah_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:layout_marginTop="@dimen/spacing_xs"
+        android:textColor="@color/gold"
+        android:textSize="@dimen/text_caption" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:background="@color/divider" />
+
+</LinearLayout>

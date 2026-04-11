@@ -1,158 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- App Name -->
-    <string name="app_name">Waqt</string>
-    <string name="app_tagline">Live Prayer Times &amp; Mosque Finder</string>
+    <string name="app_name">WAQT</string>
+    <string name="app_name_arabic">وَقْت</string>
+    <string name="app_tagline">Prayer Times &amp; Mosque Finder</string>
 
-    <!-- Bismillah -->
-    <string name="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</string>
-    <string name="bismillah_short">بِسْمِ اللَّهِ</string>
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_mosques">Mosques</string>
+    <string name="nav_quran">Quran</string>
+    <string name="nav_qibla">Qibla</string>
 
-    <!-- Prayer Names (English) -->
-    <string name="fajr">Fajr</string>
-    <string name="sunrise">Sunrise</string>
-    <string name="dhuhr">Dhuhr</string>
-    <string name="asr">Asr</string>
-    <string name="maghrib">Maghrib</string>
-    <string name="isha">Isha</string>
-    <string name="jumuah">Jumu\'ah</string>
-
-    <!-- Prayer Names (Arabic) -->
-    <string name="fajr_ar">الفجر</string>
-    <string name="sunrise_ar">الشروق</string>
-    <string name="dhuhr_ar">الظهر</string>
-    <string name="asr_ar">العصر</string>
-    <string name="maghrib_ar">المغرب</string>
-    <string name="isha_ar">العشاء</string>
-    <string name="jumuah_ar">الجمعة</string>
-
-    <!-- Authentication -->
-    <string name="sign_in">Sign In</string>
-    <string name="sign_up">Sign Up</string>
-    <string name="sign_out">Sign Out</string>
-    <string name="email">Email</string>
-    <string name="password">Password</string>
-    <string name="confirm_password">Confirm Password</string>
-    <string name="forgot_password">Forgot Password?</string>
-    <string name="or_continue_with">Or continue with</string>
-    <string name="google_sign_in">Sign in with Google</string>
-    <string name="create_account">Create Account</string>
-    <string name="already_have_account">Already have an account?</string>
-    <string name="dont_have_account">Don\'t have an account?</string>
-
-    <!-- Map Screen -->
-    <string name="search_mosques">Search mosques…</string>
-    <string name="my_location">My Location</string>
-    <string name="qibla">Qibla</string>
-    <string name="radius_filter">Radius Filter</string>
-    <string name="nearby_mosques">Nearby Mosques</string>
-    <string name="directions">Directions</string>
-    <string name="subscribe">Subscribe</string>
-    <string name="unsubscribe">Unsubscribe</string>
-    <string name="digital_board">Digital Board</string>
-    <string name="distance_away">%s away</string>
-    <string name="next_prayer_in">%1$s in %2$s</string>
-    <string name="prayer_time_format">%1$s • %2$s</string>
-
-    <!-- Mosque Detail -->
-    <string name="mosque_detail">Mosque Detail</string>
-    <string name="prayer_timetable">Prayer Timetable</string>
-    <string name="prayer_times">Prayer Times</string>
+    <!-- Home / Prayer Times -->
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Sunrise</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
     <string name="next_prayer">Next Prayer</string>
-    <string name="live_broadcast">Live Broadcast</string>
-    <string name="live_label">🔴 LIVE</string>
-    <string name="get_directions">Get Directions</string>
-    <string name="verified">Verified</string>
-    <string name="mosque_info">Mosque Information</string>
-
-    <!-- Digital Board -->
-    <string name="digital_board_title">Digital Board</string>
-    <string name="countdown_format">%1$02d:%2$02d:%3$02d</string>
-    <string name="live_update">⚡ LIVE UPDATE</string>
-
-    <!-- Admin Dashboard -->
-    <string name="admin_dashboard">Admin Dashboard</string>
-    <string name="edit_prayer_times">Edit Prayer Times</string>
-    <string name="update_prayer_times">Update Prayer Times</string>
-    <string name="save_prayer_times">Save Prayer Times</string>
-    <string name="go_live">Go Live</string>
-    <string name="live_broadcasting">Live Broadcasting</string>
-    <string name="push_broadcast">Push Broadcast</string>
-    <string name="select_prayer">Select Prayer</string>
-    <string name="new_time">New Time</string>
-    <string name="broadcast_message">Message</string>
-    <string name="announcement">Announcement</string>
-    <string name="announcement_hint">Type your announcement here…</string>
-    <string name="add_announcement">Add Announcement</string>
-    <string name="subscribers">Subscribers</string>
-    <string name="broadcast_history">Broadcast History</string>
-    <string name="save_changes">Save Changes</string>
-
-    <!-- Qibla -->
-    <string name="qibla_finder">Qibla Finder</string>
-    <string name="qibla_direction">Qibla Direction</string>
-    <string name="degrees_format">%1$.1f°</string>
-    <string name="distance_to_mecca">Distance to Mecca: %s</string>
-
-    <!-- Settings -->
-    <string name="settings">Settings</string>
+    <string name="time_remaining">Time Remaining</string>
+    <string name="today_prayer_times">Today\'s Prayer Times</string>
     <string name="calculation_method">Calculation Method</string>
-    <string name="madhab">Madhab</string>
-    <string name="hanafi">Hanafi</string>
-    <string name="shafi">Shafi\'i</string>
-    <string name="notification_preferences">Notification Preferences</string>
-    <string name="azan_audio">Azan Audio</string>
-    <string name="language">Language</string>
-    <string name="default_radius">Default Radius</string>
-    <string name="dark_mode">Dark Mode</string>
 
     <!-- Calculation Methods -->
-    <string name="method_karachi">University of Islamic Sciences, Karachi</string>
     <string name="method_mwl">Muslim World League</string>
-    <string name="method_isna">Islamic Society of North America (ISNA)</string>
-    <string name="method_egyptian">Egyptian General Authority</string>
-    <string name="method_makkah">Umm Al-Qura University, Makkah</string>
+    <string name="method_isna">ISNA</string>
+    <string name="method_egyptian">Egyptian</string>
+    <string name="method_karachi">Karachi</string>
+    <string name="method_makkah">Umm Al-Qura</string>
     <string name="method_dubai">Dubai</string>
-    <string name="method_moon_sighting">Moon Sighting Committee</string>
+    <string name="method_kuwait">Kuwait</string>
+    <string name="method_qatar">Qatar</string>
+    <string name="method_singapore">Singapore</string>
+    <string name="method_tehran">Tehran</string>
+    <string name="method_turkey">Turkey</string>
 
-    <!-- Radius Options -->
-    <string name="radius_1km">1 km</string>
-    <string name="radius_3km">3 km</string>
-    <string name="radius_5km">5 km</string>
-    <string name="radius_10km">10 km</string>
+    <!-- Mosque Finder -->
+    <string name="nearby_mosques">Nearby Mosques</string>
+    <string name="search_mosques">Search mosques…</string>
+    <string name="get_directions">Directions</string>
+    <string name="map_view">Map</string>
+    <string name="list_view">List</string>
+    <string name="distance_format">%s away</string>
+    <string name="no_mosques_found">No mosques found nearby</string>
+    <string name="loading_mosques">Finding mosques near you…</string>
+    <string name="register_mosque">Register Mosque</string>
 
-    <!-- Notifications -->
-    <string name="notification_channel_prayer">Prayer Times</string>
-    <string name="notification_channel_broadcast">Live Broadcasts</string>
-    <string name="notification_channel_geofence">Nearby Mosques</string>
-    <string name="notification_channel_location">Location Service</string>
-    <string name="notification_prayer_approaching">%1$s at %2$s – %3$s</string>
-    <string name="notification_near_mosque">You are near %1$s. %2$s in %3$s</string>
-    <string name="notification_live_broadcast">🔴 %1$s: %2$s</string>
-    <string name="location_service_running">Tracking your location for nearby mosques</string>
+    <!-- Quran -->
+    <string name="quran_title">Holy Quran</string>
+    <string name="read_quran">Read Quran</string>
+    <string name="search_surah">Search Surah…</string>
+    <string name="live_badge">LIVE</string>
 
-    <!-- Permissions -->
-    <string name="location_permission_title">Location Permission Required</string>
-    <string name="location_permission_message">NamazWaqt Live needs your location to find nearby mosques and calculate accurate prayer times.</string>
-    <string name="background_location_message">To receive notifications when you\'re near a mosque, please allow location access all the time.</string>
-    <string name="grant_permission">Grant Permission</string>
+    <!-- Qibla -->
+    <string name="qibla_direction">Qibla Direction</string>
+    <string name="qibla_bearing">%1$.1f°</string>
+    <string name="face_qibla">Face this direction for prayer</string>
+    <string name="calibrate_compass">Calibrate your compass by moving your phone in a figure-8 pattern</string>
+    <string name="sensor_not_available">Compass sensor not available on this device</string>
 
-    <!-- Errors -->
-    <string name="error_generic">Something went wrong. Please try again.</string>
-    <string name="error_no_internet">No internet connection.</string>
-    <string name="error_location_unavailable">Unable to get your location.</string>
-    <string name="error_no_mosques_nearby">No mosques found nearby.</string>
+    <!-- Mosque Registration -->
+    <string name="register_new_mosque">Register New Mosque</string>
+    <string name="mosque_name">Mosque Name</string>
+    <string name="mosque_address">Address</string>
+    <string name="contact_number">Contact Number</string>
+    <string name="stream_url">Stream URL (optional)</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="use_current_location">Use Current Location</string>
+    <string name="submit">Submit</string>
+    <string name="registration_success">Mosque registered successfully!</string>
+    <string name="registration_error">Failed to register mosque. Please try again.</string>
+    <string name="field_required">This field is required</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Accurate Prayer Times</string>
+    <string name="onboarding_desc_1">Get precise prayer times calculated for your exact location with multiple method support</string>
+    <string name="onboarding_title_2">Find Nearby Mosques</string>
+    <string name="onboarding_desc_2">Discover mosques around you with live map, directions, and real-time broadcast status</string>
+    <string name="onboarding_title_3">Live Prayer Broadcasts</string>
+    <string name="onboarding_desc_3">Tune in to live Azan and prayer audio streams from mosques in your area</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+    <string name="skip">Skip</string>
 
     <!-- General -->
-    <string name="loading">Loading…</string>
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="location_permission_message">WAQT needs your location to calculate prayer times and find nearby mosques</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="notification_channel_prayer">Prayer Times</string>
+    <string name="notification_channel_prayer_desc">Prayer time reminders and Azan notifications</string>
+    <string name="notification_channel_live">Live Broadcasts</string>
+    <string name="notification_channel_live_desc">Notifications for live prayer broadcasts</string>
+    <string name="error_location">Unable to get your location</string>
+    <string name="retry">Retry</string>
     <string name="cancel">Cancel</string>
     <string name="ok">OK</string>
-    <string name="save">Save</string>
-    <string name="delete">Delete</string>
-    <string name="edit">Edit</string>
-    <string name="share">Share</string>
-    <string name="today">Today</string>
-
-    <!-- Firebase Auth -->
-    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
 </resources>

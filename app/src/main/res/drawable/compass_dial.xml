@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+    <!-- Outer ring -->
+    <path
+        android:strokeColor="@color/gold"
+        android:strokeWidth="2"
+        android:pathData="M140,10 A130,130 0,1,1 139.99,10z"
+        android:fillColor="@android:color/transparent" />
+    <!-- Degree marks (N, E, S, W) -->
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M137,15 L140,5 L143,15z" />
+    <path
+        android:fillColor="@color/text_secondary"
+        android:pathData="M265,137 L275,140 L265,143z" />
+    <path
+        android:fillColor="@color/text_secondary"
+        android:pathData="M137,265 L140,275 L143,265z" />
+    <path
+        android:fillColor="@color/text_secondary"
+        android:pathData="M15,137 L5,140 L15,143z" />
+    <!-- Inner circle -->
+    <path
+        android:strokeColor="@color/dark_card_elevated"
+        android:strokeWidth="1"
+        android:pathData="M140,40 A100,100 0,1,1 139.99,40z"
+        android:fillColor="@android:color/transparent" />
+</vector>

@@ -1,72 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Primary Colors — Islamic Green and Gold -->
-    <color name="primary">#1B5E20</color>
-    <color name="primary_dark">#0D3B0F</color>
-    <color name="primary_light">#2E7D32</color>
-    <color name="primary_variant">#388E3C</color>
+    <!-- Sacred Night Theme Colors -->
+    <color name="obsidian">#FF0D0D0D</color>
+    <color name="gold">#FFC9A84C</color>
+    <color name="gold_dark">#FF9E7B2F</color>
+    <color name="gold_light">#FFDFC07A</color>
+    <color name="emerald">#FF2ECC71</color>
+    <color name="emerald_dark">#FF27AE60</color>
+    <color name="dark_card">#FF1A1A2E</color>
+    <color name="dark_card_elevated">#FF222240</color>
+    <color name="text_primary">#FFF5F5F5</color>
+    <color name="text_secondary">#FF9E9E9E</color>
+    <color name="text_hint">#FF666666</color>
+    <color name="google_teal">#00838F</color>
+    <color name="google_blue">#4285F4</color>
+    <color name="google_bg">#FFF8F9FA</color>
+    <color name="glass_white">#B3FFFFFF</color>
+    <color name="glass_dark">#B30D0D0D</color>
+    <color name="glass_border">#33FFFFFF</color>
 
-    <!-- Secondary Colors — Gold -->
-    <color name="secondary">#FFD700</color>
-    <color name="secondary_dark">#C7A600</color>
-    <color name="secondary_light">#FFE44D</color>
+    <!-- Status & Semantic Colors -->
+    <color name="live_red">#FFFF4444</color>
+    <color name="live_red_bg">#33FF4444</color>
+    <color name="success_green">#FF2ECC71</color>
+    <color name="warning_amber">#FFFFC107</color>
+    <color name="error_red">#FFCF6679</color>
 
-    <!-- Accent / Live Indicator -->
-    <color name="accent">#4CAF50</color>
-    <color name="live_indicator">#4CAF50</color>
-    <color name="live_pulse">#804CAF50</color>
+    <!-- Surface Colors -->
+    <color name="surface_dark">#FF121212</color>
+    <color name="surface_medium">#FF1E1E1E</color>
+    <color name="divider">#1AFFFFFF</color>
+    <color name="ripple_gold">#33C9A84C</color>
 
-    <!-- Background Colors -->
-    <color name="background_light">#FAFAFA</color>
-    <color name="background_dark">#121212</color>
-    <color name="surface_light">#FFFFFF</color>
-    <color name="surface_dark">#1E1E1E</color>
-
-    <!-- Text Colors -->
-    <color name="text_primary">#212121</color>
-    <color name="text_secondary">#757575</color>
-    <color name="text_primary_dark">#FFFFFF</color>
-    <color name="text_secondary_dark">#B0B0B0</color>
-    <color name="text_on_primary">#FFFFFF</color>
-    <color name="text_on_secondary">#000000</color>
-
-    <!-- Digital Board Colors -->
-    <color name="board_background">#000000</color>
-    <color name="board_gold">#FFD700</color>
-    <color name="board_green">#4CAF50</color>
-    <color name="board_text">#FFFFFF</color>
-    <color name="board_muted">#555555</color>
-    <color name="board_highlight">#FF5722</color>
-    <color name="board_prayer_active">#FFD700</color>
-    <color name="board_prayer_passed">#444444</color>
-    <color name="board_ticker_bg">#1A1A1A</color>
-
-    <!-- Digital Board Color Aliases (used in layouts) -->
-    <color name="digital_board_bg">#000000</color>
-    <color name="digital_board_gold">#FFD700</color>
-    <color name="digital_board_green">#4CAF50</color>
-    <color name="digital_board_text">#FFFFFF</color>
-    <color name="live_red">#F44336</color>
-
-    <!-- Prayer-specific Colors -->
-    <color name="prayer_fajr">#1565C0</color>
-    <color name="prayer_sunrise">#FF8F00</color>
-    <color name="prayer_dhuhr">#F9A825</color>
-    <color name="prayer_asr">#EF6C00</color>
-    <color name="prayer_maghrib">#D84315</color>
-    <color name="prayer_isha">#283593</color>
-
-    <!-- Status Colors -->
-    <color name="verified_badge">#2196F3</color>
-    <color name="error">#D32F2F</color>
-    <color name="warning">#FF9800</color>
-    <color name="success">#4CAF50</color>
-
-    <!-- Map Marker Colors -->
-    <color name="marker_bubble_bg">#1B5E20</color>
-    <color name="marker_bubble_text">#FFFFFF</color>
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_bg">#FF0D0D0D</color>
+    <color name="nav_item_active">#FFC9A84C</color>
+    <color name="nav_item_inactive">#FF666666</color>
 
     <!-- Transparent -->
     <color name="transparent">#00000000</color>
-    <color name="scrim">#80000000</color>
+    <color name="black_overlay">#80000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
 </resources>

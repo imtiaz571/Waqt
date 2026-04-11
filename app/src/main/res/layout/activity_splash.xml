@@ -1,63 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Splash Screen Layout — Mosque dome logo with animated app name -->
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/primary"
-    android:gravity="center">
+    android:background="@color/obsidian">
 
-    <!-- Bismillah text at top -->
+    <!-- Gold Crescent Logo -->
+    <ImageView
+        android:id="@+id/splash_logo"
+        android:layout_width="@dimen/splash_logo_size"
+        android:layout_height="@dimen/splash_logo_size"
+        android:src="@drawable/ic_crescent_logo"
+        android:contentDescription="@string/app_name"
+        app:layout_constraintBottom_toTopOf="@+id/splash_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <!-- App Name -->
     <TextView
-        android:id="@+id/tv_bismillah"
+        android:id="@+id/splash_title"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_alignParentTop="true"
-        android:layout_centerHorizontal="true"
-        android:layout_marginTop="80dp"
-        android:text="@string/bismillah"
-        android:textColor="@color/secondary"
-        android:textSize="22sp"
-        android:alpha="0" />
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="@string/app_name"
+        android:textColor="@color/gold"
+        android:textSize="@dimen/splash_title_size"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        app:layout_constraintBottom_toTopOf="@+id/splash_subtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/splash_logo" />
 
-    <!-- Center content -->
-    <LinearLayout
+    <!-- Arabic Name -->
+    <TextView
+        android:id="@+id/splash_subtitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_centerInParent="true"
-        android:gravity="center"
-        android:orientation="vertical">
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="@string/app_name_arabic"
+        android:textColor="@color/gold_light"
+        android:textSize="@dimen/text_title"
+        app:layout_constraintBottom_toTopOf="@+id/splash_tagline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/splash_title" />
 
-        <!-- Mosque dome icon -->
-        <ImageView
-            android:id="@+id/iv_mosque_logo"
-            android:layout_width="140dp"
-            android:layout_height="140dp"
-            android:src="@drawable/ic_mosque_dome"
-            android:contentDescription="Mosque dome logo"
-            android:alpha="0" />
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/splash_tagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:text="@string/app_tagline"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_body_small"
+        android:letterSpacing="0.1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/splash_subtitle" />
 
-        <!-- App Name -->
-        <TextView
-            android:id="@+id/tv_app_name"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:text="@string/app_name"
-            android:textColor="@color/text_on_primary"
-            android:textSize="32sp"
-            android:textStyle="bold"
-            android:alpha="0" />
-
-        <!-- Tagline -->
-        <TextView
-            android:id="@+id/tv_tagline"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/app_tagline"
-            android:textColor="#B0FFFFFF"
-            android:textSize="16sp"
-            android:alpha="0" />
-    </LinearLayout>
-
-</RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

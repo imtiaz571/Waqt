@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="120dp"
+    android:viewportWidth="48"
+    android:viewportHeight="120">
+    <!-- Needle pointing up (gold top half) -->
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M24,0 L30,55 L24,50 L18,55z" />
+    <!-- Bottom half (dark) -->
+    <path
+        android:fillColor="@color/text_secondary"
+        android:pathData="M24,120 L30,65 L24,70 L18,65z" />
+    <!-- Center dot -->
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M24,55 m-5,0 a5,5 0,1,1 10,0 a5,5 0,1,1 -10,0" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Gold Crescent Moon -->
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M80,20 A60,60 0,1,1 80,140 A45,45 0,1,0 80,20z" />
+    <!-- Star -->
+    <path
+        android:fillColor="@color/gold"
+        android:pathData="M105,55 L108,65 L118,65 L110,72 L113,82 L105,75 L97,82 L100,72 L92,65 L102,65z" />
+</vector>

@@ -13,21 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
-
-# Gradle
-.gradle/
-build/
+log_emu.txt
+log_rz.txt
 app/build/
-*.apk
-*.ap_
-*.aab
-*.dex
-*.class
-bin/
-gen/
-out/
-.idea/
-*.iml
-*.jks
-*.keystore
-local.properties

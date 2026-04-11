@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.namazwaqt.live.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_mosques"
+        android:name="com.namazwaqt.live.ui.map.MapFragment"
+        android:label="@string/nav_mosques"
+        tools:layout="@layout/fragment_map" />
+
+    <fragment
+        android:id="@+id/nav_quran"
+        android:name="com.namazwaqt.live.ui.quran.QuranFragment"
+        android:label="@string/nav_quran"
+        tools:layout="@layout/fragment_quran">
+        <action
+            android:id="@+id/action_quran_to_surah_read"
+            app:destination="@id/nav_surah_read" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_surah_read"
+        android:name="com.namazwaqt.live.ui.quran.SurahReadFragment"
+        android:label="Surah"
+        tools:layout="@layout/fragment_surah_read" />
+
+    <fragment
+        android:id="@+id/nav_qibla"
+        android:name="com.namazwaqt.live.ui.qibla.QiblaFragment"
+        android:label="@string/nav_qibla"
+        tools:layout="@layout/fragment_qibla" />
+</navigation>
