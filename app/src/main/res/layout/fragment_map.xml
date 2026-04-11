@@ -1,58 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/obsidian">
 
-    <!-- OSMDroid Map View (Full Screen) -->
-
-    <!-- Floating Header Bar (Glassmorphism) -->
-    <org.osmdroid.views.MapView
-        android:id="@+id/map_view"
+    <!-- Map & Floating Elements Container -->
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.0" />
+        android:layout_height="match_parent">
 
-    <com.google.android.material.card.MaterialCardView
-        android:id="@+id/header_card"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_margin="@dimen/spacing_md"
-        app:cardBackgroundColor="@color/glass_white"
-        app:cardCornerRadius="24dp"
-        app:cardElevation="12dp"
-        app:strokeColor="@color/glass_border"
-        app:strokeWidth="1dp"
-        app:layout_constraintTop_toTopOf="parent">
+        <!-- OSMDroid Map View -->
+        <org.osmdroid.views.MapView
+            android:id="@+id/map_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
+        <!-- Glass Pill Header -->
         <LinearLayout
+            android:id="@+id/header_pill"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginHorizontal="14dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_glass_pill"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingHorizontal="@dimen/spacing_md"
-            android:paddingVertical="@dimen/spacing_sm">
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="10dp"
+            android:elevation="12dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/ic_crescent_logo"
+                app:tint="@color/gold" />
 
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="@string/nearby_mosques"
-                android:textColor="@color/black"
-                android:textSize="@dimen/text_subtitle"
+                android:layout_marginStart="6dp"
+                android:text="Waqt"
+                android:textColor="@color/gold"
+                android:textSize="18sp"
                 android:textStyle="bold"
-                android:letterSpacing="0.02" />
+                android:letterSpacing="0.04"
+                android:fontFamily="serif" />
 
             <com.google.android.material.button.MaterialButtonToggleGroup
                 android:id="@+id/toggle_view"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:background="#0DFFFFFF"
+                android:padding="3dp"
                 app:singleSelection="true"
                 app:selectionRequired="true"
                 app:checkedButton="@+id/btn_map_view">
@@ -61,138 +69,180 @@
                     android:id="@+id/btn_map_view"
                     style="@style/Widget.Material3.Button.TonalButton"
                     android:layout_width="wrap_content"
-                    android:layout_height="38dp"
+                    android:layout_height="32dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
                     android:text="@string/map_view"
-                    android:textSize="@dimen/text_caption"
-                    android:paddingHorizontal="@dimen/spacing_md" />
+                    android:textSize="10sp"
+                    android:paddingHorizontal="10dp"
+                    app:cornerRadius="9dp" />
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_list_view"
                     style="@style/Widget.Material3.Button.TonalButton"
                     android:layout_width="wrap_content"
-                    android:layout_height="38dp"
+                    android:layout_height="32dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
                     android:text="@string/list_view"
-                    android:textSize="@dimen/text_caption"
-                    android:paddingHorizontal="@dimen/spacing_md" />
+                    android:textSize="10sp"
+                    android:paddingHorizontal="10dp"
+                    app:cornerRadius="9dp" />
             </com.google.android.material.button.MaterialButtonToggleGroup>
         </LinearLayout>
-    </com.google.android.material.card.MaterialCardView>
-
-    <!-- List View (overlays map when shown) -->
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recycler_mosques"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_marginTop="86dp"
-        android:clipToPadding="false"
-        android:paddingTop="@dimen/spacing_sm"
-        android:paddingBottom="100dp"
-        android:visibility="gone"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <!-- FAB: My Location (Premium White) -->
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fab_my_location"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_margin="@dimen/spacing_md"
-        android:contentDescription="Center on my location"
-        android:src="@drawable/ic_my_location"
-        app:backgroundTint="@color/white"
-        app:tint="@color/google_blue"
-        app:elevation="8dp"
-        app:fabSize="normal"
-        app:rippleColor="@color/google_bg"
-        app:layout_constraintBottom_toTopOf="@+id/fab_directions"
-        app:layout_constraintEnd_toEndOf="parent" />
-
-    <!-- FAB: Directions (Modern Rounded Square) -->
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fab_directions"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_margin="@dimen/spacing_md"
-        android:contentDescription="Get Directions"
-        android:src="@drawable/ic_directions"
-        android:visibility="gone"
-        app:backgroundTint="@color/google_teal"
-        app:tint="@color/white"
-        app:elevation="8dp"
-        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
-
-    <!-- FAB: Register Mosque (Accent Gold) -->
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fab_register"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_margin="@dimen/spacing_md"
-        android:contentDescription="@string/register_mosque"
-        android:src="@android:drawable/ic_input_add"
-        app:backgroundTint="@color/gold"
-        app:tint="@color/obsidian"
-        app:elevation="8dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
-
-    <!-- Loading Indicator -->
-    <ProgressBar
-        android:id="@+id/progress_bar"
-        android:layout_width="56dp"
-        android:layout_height="56dp"
-        android:indeterminateTint="@color/gold"
-        android:elevation="20dp"
-        android:visibility="gone"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <!-- Empty State / Error Layout (Premium Card) -->
-    <androidx.cardview.widget.CardView
-        android:id="@+id/card_retry"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_margin="@dimen/spacing_lg"
-        android:visibility="gone"
-        app:cardBackgroundColor="@color/white"
-        app:cardCornerRadius="28dp"
-        app:cardElevation="16dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
 
         <LinearLayout
+            android:id="@+id/fab_col"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:gravity="center"
             android:orientation="vertical"
-            android:padding="@dimen/spacing_lg">
+            android:gravity="center"
+            android:layout_marginEnd="14dp"
+            android:layout_marginBottom="260dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
 
-            <TextView
-                android:id="@+id/text_empty"
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/fab_my_location"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/no_mosques_found"
-                android:textColor="@color/black"
-                android:textSize="@dimen/text_body"
-                android:textStyle="bold"
-                android:gravity="center"
-                android:layout_marginBottom="@dimen/spacing_md" />
+                android:layout_marginBottom="8dp"
+                android:contentDescription="Center on my location"
+                android:src="@drawable/ic_my_location"
+                app:backgroundTint="@color/fab_dark_bg"
+                app:tint="@color/google_blue"
+                app:elevation="8dp"
+                app:fabSize="mini"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent"
+                app:rippleColor="@color/google_bg" />
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btn_retry"
-                style="@style/Widget.Material3.Button.TonalButton"
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/fab_register"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Retry Loading"
-                app:icon="@android:drawable/ic_menu_rotate" />
+                android:contentDescription="@string/register_mosque"
+                android:src="@android:drawable/ic_input_add"
+                app:backgroundTint="@color/gold"
+                app:tint="@color/obsidian"
+                app:elevation="8dp"
+                app:fabSize="mini"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent" />
+            
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/fab_directions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:contentDescription="Get Directions"
+                android:src="@drawable/ic_directions"
+                android:visibility="gone"
+                app:backgroundTint="@color/google_teal"
+                app:tint="@color/white"
+                app:elevation="8dp"
+                app:fabSize="mini"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.SmallComponent" />
         </LinearLayout>
-    </androidx.cardview.widget.CardView>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <!-- Loading Indicator -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:indeterminateTint="@color/gold"
+            android:elevation="20dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Empty State / Error Layout -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_retry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/spacing_lg"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/dark_card_elevated"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_lg">
+
+                <TextView
+                    android:id="@+id/text_empty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/no_mosques_found"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/text_body"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_marginBottom="@dimen/spacing_md" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_retry"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Retry Loading"
+                    app:icon="@android:drawable/ic_menu_rotate" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- The Bottom Sheet Tray -->
+    <LinearLayout
+        android:id="@+id/bottom_sheet_tray"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_bottom_sheet"
+        android:orientation="vertical"
+        android:elevation="16dp"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+        app:behavior_peekHeight="220dp"
+        app:behavior_hideable="false">
+
+        <!-- Sheet Handle Hint -->
+        <View
+            android:id="@+id/sheet_handle"
+            android:layout_width="36dp"
+            android:layout_height="3dp"
+            android:layout_marginTop="12dp"
+            android:layout_gravity="center_horizontal"
+            android:background="#26FFFFFF" />
+        
+        <!-- Sheet Label -->
+        <TextView
+            android:id="@+id/sheet_label_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="Locating nearby mosques..."
+            android:textColor="#B3C8962A"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:textAllCaps="true" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_mosques"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="100dp" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
